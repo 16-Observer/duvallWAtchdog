@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29",
+ "generated": "2026-11-30",
  "requests": [
   {
    "id": "26-416",
@@ -273,7 +273,7 @@
    "id": "26-370",
    "date": "2026-10-30",
    "due": "2026-11-29",
-   "state": "Due soon",
+   "state": "Overdue",
    "department": "City Clerk's Office",
    "text": "All comment letters received related to the SEPA comment period on Title 14 and Comp Plan Amendments, SEPA File No. 202603486.",
    "url": "https://duvallwa.nextrequest.com/requests/26-370",
