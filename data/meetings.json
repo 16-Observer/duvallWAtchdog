@@ -1,28 +1,6 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "upcoming": [
-  {
-   "id": "https://www.duvallwa.gov/Calendar.aspx?EID=6647",
-   "title": "Committee of the Whole Workshop",
-   "canceled": false,
-   "date": "2026-12-01",
-   "start": "2026-12-01T17:30:00",
-   "end": "2026-12-01T19:00:00",
-   "location": "Riverview School District Administrative Building<br>15510 1st Avenue NEDuvall, WA 98019",
-   "url": "https://www.duvallwa.gov/Calendar.aspx?EID=6647",
-   "agenda": null
-  },
-  {
-   "id": "https://www.duvallwa.gov/Calendar.aspx?EID=6751",
-   "title": "Duvall City Council Meeting",
-   "canceled": false,
-   "date": "2026-12-01",
-   "start": "2026-12-01T19:00:00",
-   "end": "2026-12-01T21:30:00",
-   "location": "Riverview School District Administrative Building<br>15510 1st Avenue, NEDuvall, WA 98019",
-   "url": "https://www.duvallwa.gov/Calendar.aspx?EID=6751",
-   "agenda": null
-  },
   {
    "id": "https://www.duvallwa.gov/Calendar.aspx?EID=11000",
    "title": "Library Board Meeting",
@@ -65,6 +43,28 @@
    "end": "2026-12-14T19:00:00",
    "location": "15619 Main St. NEDuvall, WA 98019",
    "url": "https://www.duvallwa.gov/Calendar.aspx?EID=9699",
+   "agenda": null
+  },
+  {
+   "id": "https://www.duvallwa.gov/Calendar.aspx?EID=6700",
+   "title": "Committee of the Whole Workshop",
+   "canceled": false,
+   "date": "2026-12-15",
+   "start": "2026-12-15T17:30:00",
+   "end": "2026-12-15T19:00:00",
+   "location": "Riverview School District Administrative Building<br>15510 1st Avenue NEDuvall, WA 98019",
+   "url": "https://www.duvallwa.gov/Calendar.aspx?EID=6700",
+   "agenda": null
+  },
+  {
+   "id": "https://www.duvallwa.gov/Calendar.aspx?EID=6804",
+   "title": "Duvall City Council Meeting",
+   "canceled": false,
+   "date": "2026-12-15",
+   "start": "2026-12-15T19:00:00",
+   "end": "2026-12-15T21:30:00",
+   "location": "Riverview School District Administrative Building<br>15510 1st Avenue NEDuvall, WA 98019",
+   "url": "https://www.duvallwa.gov/Calendar.aspx?EID=6804",
    "agenda": null
   }
  ],
