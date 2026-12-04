@@ -1,6 +1,28 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "requests": [
+  {
+   "id": "26-430",
+   "date": "2026-12-03",
+   "due": "2027-01-02",
+   "state": "Open",
+   "department": "City Clerk's Office",
+   "text": "Under the Public Records Act, chapter 42.56 RCW, I am requesting the records listed below. The draft 2024 Comprehensive Plan amendments rely on the housing pipeline to calculate Duvall's remaining housing need. The Housing Element counts 208 pipeline units: 12 at the 65 Degrees condo building, 24 at the Main Street Development, 1 ADU, 146 market-rate units, and 25 at Acres of Diamonds. The most recent Current Development Map I could find on the City's website is dated March 2024. Residents cannot check these figures or see how much approved housing is still waiting to be built, without current records. Unless noted, the request covers January 1, 2020, to the date of this letter. Records requ",
+   "url": "https://duvallwa.nextrequest.com/requests/26-430",
+   "projects": [
+    "spr18-005",
+    "spr-25-1",
+    "su18-004",
+    "spr-24-2",
+    "su21-001",
+    "su18-005",
+    "spr-23-2",
+    "spr20-005",
+    "spr02-005"
+   ],
+   "documents": [],
+   "docs_ok": true
+  },
   {
    "id": "26-422",
    "date": "2026-11-30",
@@ -266,7 +288,7 @@
    "id": "26-390",
    "date": "2026-11-10",
    "due": "2026-12-10",
-   "state": "Open",
+   "state": "Due soon",
    "department": "City Clerk's Office",
    "text": "I am looking for all right-of-way permits and any other permits Comcast obtained for utility work within The Ridge on Big Rock, along with the associated site plans, construction drawings, or other documents showing exactly where the digging, trenching, or boring took place. I believe the work was done in 2026, but the permits may have been issued as early as 2025. I want to make sure we capture all permits and plans related to Comcast’s work in the neighborhood during that timeframe.",
    "url": "https://duvallwa.nextrequest.com/requests/26-390",
