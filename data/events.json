@@ -1,5 +1,15 @@
 [
  {
+  "id": "ddc49925c34a",
+  "type": "records_released",
+  "date": "2026-12-09",
+  "found": "2026-12-09",
+  "title": "Records released for request 26-325 (145th Street Village)",
+  "detail": "Blueline - New Invoice #22577 - Duvall Planning Services .msg, Blueline - New Invoice #22674.msg, Blueline - New Invoice #22991 (42).msg, Blueline - New Invoice #22891.msg",
+  "url": "https://duvallwa.nextrequest.com/requests/26-325",
+  "project": "su20-001"
+ },
+ {
   "id": "9ffd68acc639",
   "type": "records_request",
   "date": "2026-12-03",

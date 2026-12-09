@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "requests": [
   {
    "id": "26-431",
@@ -39,7 +39,7 @@
    "id": "26-422",
    "date": "2026-11-30",
    "due": "2026-12-30",
-   "state": "Open",
+   "state": "Waiting for requester",
    "department": "City Clerk's Office",
    "text": "Dear Custodian of Records, Under the Washington Public Records Act (RCW 42.56), I am requesting the following records of the City of Duvall, held by its building, development services, or community development department, including fire and engineering plan review: For commercial and multifamily building permit applications reviewed from January 1, 2020 to the present: 1. all plan review correction letters, comment letters, and lists of review comments sent to applicants; and 2. all response letters the applicants sent back to address those comments. An export of review comments and responses from your permitting system (for example, an Accela workflow comment report or a ProjectDox changema",
    "url": "https://duvallwa.nextrequest.com/requests/26-422",
@@ -641,14 +641,140 @@
    "id": "26-325",
    "date": "2026-10-09",
    "due": "2026-11-09",
-   "state": "Waiting for requester",
+   "state": "Overdue",
    "department": "City Clerk's Office",
    "text": "Please provide emails and attachments from January 1, 2020, through the date of this request, sent or received by current or former City Administrators, Community Development Directors, or Planning Directors, containing any of these search terms: Bright Future Enterprise Future Success Enterprise Ji Jun Chen 145th Street Village 2426069002 26519 NE 145th Please provide records electronically and in installments as available. Thank you!",
    "url": "https://duvallwa.nextrequest.com/requests/26-325",
    "projects": [
     "su20-001"
    ],
-   "documents": [],
+   "documents": [
+    {
+     "title": "Blueline - New Invoice #22577 - Duvall Planning Services .msg",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-325/aaa5d27a-ebfb-4fab-b382-d02fa5300fd0.msg",
+     "uploaded": "11/09/2026"
+    },
+    {
+     "title": "Blueline - New Invoice #22674.msg",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-325/fdcbd096-d776-4567-a3d3-59571e59dce6.msg",
+     "uploaded": "11/09/2026"
+    },
+    {
+     "title": "Blueline - New Invoice #22991 (42).msg",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-325/991c6aa5-c1d7-4ee4-8e54-a0c7e1c46150.msg",
+     "uploaded": "11/09/2026"
+    },
+    {
+     "title": "Blueline - New Invoice #22891.msg",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-325/0eccc910-435b-46f1-b210-1d8aad5d0595.msg",
+     "uploaded": "11/09/2026"
+    },
+    {
+     "title": "Blueline - New Invoice #22991.msg",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-325/0b63451e-f6e8-43d7-bad6-eccf98d76767.msg",
+     "uploaded": "11/09/2026"
+    },
+    {
+     "title": "Blueline - New Invoice #23184.msg",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-325/b2de2dad-b6c7-463b-aff1-d3830becf94a.msg",
+     "uploaded": "11/09/2026"
+    },
+    {
+     "title": "Blueline December Billing.msg",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-325/09dbf56b-ce4a-485d-a29d-c0ef09b94c54.msg",
+     "uploaded": "11/09/2026"
+    },
+    {
+     "title": "Blueline - New Invoice #23413 - Duvall Planning Services.msg",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-325/8e556361-edd1-4fa4-8b8c-42d0ecbaa131.msg",
+     "uploaded": "11/09/2026"
+    },
+    {
+     "title": "Blueline invoice.msg",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-325/bc85b584-1a53-4104-80f8-82eb0eaf4274.msg",
+     "uploaded": "11/09/2026"
+    },
+    {
+     "title": "Bright Future.msg",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-325/21a6ce18-abf2-40e4-a5b0-cb1668db90dc.msg",
+     "uploaded": "11/09/2026"
+    },
+    {
+     "title": "Bright Future (58).msg",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-325/908f5912-b8cb-497e-87e5-bd55c2405c5e.msg",
+     "uploaded": "11/09/2026"
+    },
+    {
+     "title": "01_05_2021 Accounts Payable (345).msg",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-325/bd99c318-487d-4abd-aa3a-f1425cdc5496.msg",
+     "uploaded": "11/09/2026"
+    },
+    {
+     "title": "01_05_2021 Accounts Payable (346).msg",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-325/ad9eb504-b7ef-4898-9577-4968160d9a68.msg",
+     "uploaded": "11/09/2026"
+    },
+    {
+     "title": "01_05_2021 Accounts Payable.msg",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-325/de200475-a890-4108-95cc-53b83b73fbb3.msg",
+     "uploaded": "11/09/2026"
+    },
+    {
+     "title": "6_1_22 Agenda Solicitation.msg",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-325/c7c5b6fa-35f2-4d59-860f-3e23a70eece5.msg",
+     "uploaded": "11/09/2026"
+    },
+    {
+     "title": "07_02_25 DRC Agenda Solicitation (8).msg",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-325/79d3fe98-aacc-427d-a0d1-35f18deb04c0.msg",
+     "uploaded": "11/09/2026"
+    },
+    {
+     "title": "07_02_25 DRC Agenda Solicitation.msg",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-325/2715bdca-d702-4e06-b35e-a65de868ed0c.msg",
+     "uploaded": "11/09/2026"
+    },
+    {
+     "title": "12_10_21 PC Documents (206).msg",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-325/e43db1d1-d11d-4216-9aba-b23e375ba0e3.msg",
+     "uploaded": "11/09/2026"
+    },
+    {
+     "title": "145th ave_ Village.msg",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-325/37831451-184c-4a9b-87d2-4bbf411358db.msg",
+     "uploaded": "11/09/2026"
+    },
+    {
+     "title": "12_10_21 PC Documents.msg",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-325/8df34799-1b52-4853-90c5-ce24db99aae2.msg",
+     "uploaded": "11/09/2026"
+    },
+    {
+     "title": "145th St_ Village.msg",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-325/5c8a40fa-c15b-44b6-87be-415391599fea.msg",
+     "uploaded": "11/09/2026"
+    },
+    {
+     "title": "145th street public comments response (390).msg",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-325/608b9aef-4098-49ba-b4df-fd4a41a16bbe.msg",
+     "uploaded": "11/09/2026"
+    },
+    {
+     "title": "145th street public comments response.msg",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-325/343e7a54-f4ff-43c1-b534-73335a042c0f.msg",
+     "uploaded": "11/09/2026"
+    },
+    {
+     "title": "145th street public comments response (391).msg",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-325/32720560-d7ae-4d47-a709-cb71bec4533b.msg",
+     "uploaded": "11/09/2026"
+    },
+    {
+     "title": "145th Street Village - Follow Up Meeting.msg",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-325/800f1e05-f995-438a-9281-12248f90c0ef.msg",
+     "uploaded": "11/09/2026"
+    }
+   ],
    "docs_ok": true
   },
   {
