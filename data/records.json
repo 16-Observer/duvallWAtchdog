@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "requests": [
   {
    "id": "26-431",
@@ -198,7 +198,7 @@
    "id": "26-402",
    "date": "2026-11-16",
    "due": "2026-12-16",
-   "state": "Open",
+   "state": "Due soon",
    "department": "City Clerk's Office",
    "text": "Request date: November 16, 2026; 7:34 PM PST I request all records related to inquiries or requests for potential annexation into the City of Duvall, covering all areas of and around the city, not just a particular side or neighborhood. Please include email correspondence, submitted requests, meeting notes, and other related documents. For the date range, I would appreciate a search covering all dates for which the City currently retains responsive records. I understand that retention periods vary, and I am only requesting records that are still available. For email searches, relevant terms include “annex,” “annexing,” “annexation,” “annexed,” “UGA,” and “urban growth area,” as well as phras",
    "url": "https://duvallwa.nextrequest.com/requests/26-402",
@@ -300,7 +300,7 @@
    "id": "26-390",
    "date": "2026-11-10",
    "due": "2026-12-10",
-   "state": "Due soon",
+   "state": "Waiting for requester",
    "department": "City Clerk's Office",
    "text": "I am looking for all right-of-way permits and any other permits Comcast obtained for utility work within The Ridge on Big Rock, along with the associated site plans, construction drawings, or other documents showing exactly where the digging, trenching, or boring took place. I believe the work was done in 2026, but the permits may have been issued as early as 2025. I want to make sure we capture all permits and plans related to Comcast’s work in the neighborhood during that timeframe.",
    "url": "https://duvallwa.nextrequest.com/requests/26-390",
