@@ -1,6 +1,18 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "requests": [
+  {
+   "id": "26-444",
+   "date": "2026-12-10",
+   "due": "2027-01-09",
+   "state": "Open",
+   "department": "City Clerk's Office",
+   "text": "Under the Washington Public Records Act, RCW 42.56, I request AI chatbot conversations concerning government functions in the City of Duvall, from October 7, 2025 through October 17, 2026, on accounts used by the following people: - Larissa Grundell; - City Administrator Cynthia McNabb; and - any employee who drafted or made substantial written contributions to any of these laws: 1. Ordinance No. 1355 (new rules for city public property and parks: no camping or overnight vehicle use, storage of property, park hours), adopted August 18, 2026 2. Ordinance No. 1350 (rewrite of Title 9 water, sewer, stormwater and utility billing, including shutoff notices), adopted April 7, 2026 3. Ordinance No",
+   "url": "https://duvallwa.nextrequest.com/requests/26-444",
+   "projects": [],
+   "documents": [],
+   "docs_ok": true
+  },
   {
    "id": "26-431",
    "date": "2026-12-03",

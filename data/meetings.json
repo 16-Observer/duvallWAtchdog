@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "upcoming": [
   {
    "id": "https://www.duvallwa.gov/Calendar.aspx?EID=9699",
@@ -14,8 +14,8 @@
   },
   {
    "id": "https://www.duvallwa.gov/Calendar.aspx?EID=6700",
-   "title": "Committee of the Whole Workshop",
-   "canceled": false,
+   "title": "Committee of the Whole Workshop - CANCELLED",
+   "canceled": true,
    "date": "2026-12-15",
    "start": "2026-12-15T17:30:00",
    "end": "2026-12-15T19:00:00",
@@ -36,8 +36,8 @@
   },
   {
    "id": "https://www.duvallwa.gov/Calendar.aspx?EID=10693",
-   "title": "Planning Commission Meeting",
-   "canceled": false,
+   "title": "Planning Commission Meeting - CANCELLED",
+   "canceled": true,
    "date": "2026-12-23",
    "start": "2026-12-23T18:00:00",
    "end": "2026-12-23T20:00:00",
