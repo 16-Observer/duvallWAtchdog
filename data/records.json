@@ -63,7 +63,7 @@
    "id": "26-419",
    "date": "2026-11-28",
    "due": "2026-12-29",
-   "state": "Open",
+   "state": "Waiting for requester",
    "department": "City Clerk's Office",
    "text": "Hello, I am a Duvall resident seeking to better understand the City’s historic preservation efforts, particularly in light of the proposed zoning amendments and discussions regarding a future historic overlay. The 1997 Duvall Cultural Resources Survey and Inventory identified numerous historically significant properties and specifically recommended establishing a Main Street Historic District. I am interested in understanding what actions were taken following the report and how its findings have informed subsequent land-use planning. Pursuant to the Washington Public Records Act (Chapter 42.56 RCW), I am requesting electronic copies of the following records: City Council and Planning Commiss",
    "url": "https://duvallwa.nextrequest.com/requests/26-419",
@@ -353,7 +353,13 @@
    "text": "All comment letters received related to the SEPA comment period on Title 14 and Comp Plan Amendments, SEPA File No. 202603486.",
    "url": "https://duvallwa.nextrequest.com/requests/26-370",
    "projects": [],
-   "documents": [],
+   "documents": [
+    {
+     "title": "Re_ Records Request 26-370 - Response to Inquiry.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-370/7a82e5dc-b81c-4a40-a2a9-3d8d39c7e67c.pdf",
+     "uploaded": "12/16/2026"
+    }
+   ],
    "docs_ok": true
   },
   {
@@ -653,7 +659,7 @@
    "id": "26-325",
    "date": "2026-10-09",
    "due": "2026-11-09",
-   "state": "Overdue",
+   "state": "Closed",
    "department": "City Clerk's Office",
    "text": "Please provide emails and attachments from January 1, 2020, through the date of this request, sent or received by current or former City Administrators, Community Development Directors, or Planning Directors, containing any of these search terms: Bright Future Enterprise Future Success Enterprise Ji Jun Chen 145th Street Village 2426069002 26519 NE 145th Please provide records electronically and in installments as available. Thank you!",
    "url": "https://duvallwa.nextrequest.com/requests/26-325",
