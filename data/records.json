@@ -2,6 +2,24 @@
  "generated": "2026-12-17",
  "requests": [
   {
+   "id": "26-451",
+   "date": "2026-12-16",
+   "due": "2027-01-15",
+   "state": "Open",
+   "department": "City Clerk's Office",
+   "text": "Thank you [name] Council, the Planning Commission, and City staff for the long hours behind the design standards, the Title 14 zoning code amendments, and the 2024 Comprehensive Plan amendments, and thank you [name] who took the time to comment. That said, I am dissatisfied with the record on which the Council adopted these three ordinances. My written submissions, including Supplement 13, identified specific places where the agenda bills and ordinances conflict with the City's own documents. The Council adopted all three ordinances on December 15, 2026, without correcting those conflicts and without a written response. Residents should be able to rely on what the City's ordinances recite, a",
+   "url": "https://duvallwa.nextrequest.com/requests/26-451",
+   "projects": [],
+   "documents": [
+    {
+     "title": "26-451 - Email from Requester.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-451/61e22934-4225-43b4-8691-bd6d4683e6e4.pdf",
+     "uploaded": "12/17/2026"
+    }
+   ],
+   "docs_ok": true
+  },
+  {
    "id": "26-444",
    "date": "2026-12-10",
    "due": "2027-01-09",
