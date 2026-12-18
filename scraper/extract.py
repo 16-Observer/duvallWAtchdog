@@ -94,7 +94,7 @@ def _issue_date(t, doc_date):
     return max(dates) if dates else doc_date
 
 
-def facts_from_text(text, doc_date=None):
+def facts_from_text(text, doc_date=None, doc_name=None):
     """Return a list of {kind, value, quote} found in one document."""
     t = flat(text)
     out = []
@@ -138,17 +138,17 @@ def facts_from_text(text, doc_date=None):
         n = int(m.group(1)) if m.group(1).isdigit() else words[m.group(1).lower()]
         if n <= 30:
             add("stories", n, m)
+    for m in re.finditer(r"building height\s*:\s*(\d{2,3}(?:\.\d+)?)\s*(?:feet|ft)", t, re.I):
+        add("height_ft", float(m.group(1)), m)
     for m in re.finditer(r"\b(\d{2,3}(?:\.\d)?)\s*(?:feet|ft\.?|foot|')\s*(?:in\s+height|tall|high|maximum height|building height)", t, re.I):
         add("height_ft", float(m.group(1)), m)
-    for m in re.finditer(r"\b(\d{1,4})\s+(?:new\s+)?(?:residential\s+|dwelling\s+|multi-?family\s+|apartment\s+|townhome\s+)?(?:dwelling units|residential units|units|apartments|townhomes)\b", t, re.I):
+    for m in re.finditer(r"\b(\d{1,4})\s+(?:new\s+)?(?:residential\s+|dwelling\s+|multi-?family\s+|apartment\s+|townhome\s+)?(?:dwelling units|residential units|units|apartments|townhomes)\b(?!\s+(?:per|/)\s*(?:gross\s+|net\s+)?acre)", t, re.I):
         if 2 <= int(m.group(1)) <= 2000:
             add("units", int(m.group(1)), m)
     for m in re.finditer(r"zon(?:ed|ing(?:\s+(?:designation|district|classification))?)\s*(?:is|of|:)?\s*([A-Z][A-Za-z\- ]{2,40}\s*\(([A-Z][A-Z0-9\-]{0,6})\))", t):
         add("zone", flat(m.group(1)), m)
-    for m in re.finditer(r"(?:hereby\s+)?(approved|approves|denied|denies)\s+(?:with\s+conditions|subject\s+to)?", t, re.I):
-        if re.search(r"decision|examiner|application|project|request", t[max(0, m.start() - 200): m.start()], re.I):
-            add("decision", "Denied" if m.group(1).lower().startswith("den") else "Approved", m)
-            break
+    if doc_name is None or DECISION_DOC_RX.search(doc_name) and not NOT_DECISION_DOC_RX.search(doc_name):
+        out += decision_facts(t)
     # one quote per (kind, value), at most 4 values per kind per document
     kept, seen, per_kind = [], set(), {}
     for f in out:
@@ -158,6 +158,48 @@ def facts_from_text(text, doc_date=None):
         per_kind[f["kind"]] = per_kind.get(f["kind"], 0) + 1
         kept.append(f)
     return kept
+
+
+# ------------------------------------------------------------- decisions
+# Only the city's own decision documents can carry a decision. Comment letters, staff reports,
+# narratives and exhibit lists quote words like "approved" and "deny" all the time.
+DECISION_DOC_RX = re.compile(r"decision|\bnod\b|final order|order on|reconsideration", re.I)
+NOT_DECISION_DOC_RX = re.compile(r"comment|staff report|recommendation|narrative|exhibit|request for|request\b|"
+                                 r"memo|response|interim|application|checklist|minutes|agenda", re.I)
+VERDICT = {"approve": "Approved", "approved": "Approved", "approves": "Approved", "grant": "Approved", "granted": "Approved",
+           "grants": "Approved", "deny": "Denied", "denied": "Denied", "denies": "Denied"}
+
+
+def decision_facts(t):
+    """Decisions stated as rulings, not as words that happen to appear in a decision document.
+
+    Recognised forms (City of Duvall notices and Hearing Examiner orders):
+      "DECISION: APPROVE subject to conditions"                       (Notice of Decision cover sheet)
+      "... applications are hereby APPROVED/DENIED/GRANTED"          (decretal paragraph)
+      "NOW, THEREFORE, the Examiner GRANTS in PART the ... Motion"   (order on reconsideration)
+    """
+    out = []
+
+    def add(kind, value, m):
+        out.append({"kind": kind, "value": value, "quote": _snip(t, m, 60, 260)})
+
+    m = re.search(r"\bDECISION\s*:\s*(APPROVED?|DENIED|DENY)\b(\s+(?:subject to|with)\s+conditions)?", t)
+    if m:
+        add("decision", VERDICT[m.group(1).lower()] + (" with conditions" if m.group(2) else ""), m)
+    if not out:
+        m = re.search(r"\b(?:is|are)\s+hereby\s+(APPROVED|DENIED|GRANTED)\b(\s+(?:subject to|with)\s+(?:the\s+)?(?:following\s+)?conditions)?", t)
+        if m:
+            add("decision", VERDICT[m.group(1).lower()] + (" with conditions" if m.group(2) else ""), m)
+    m = re.search(r"NOW,?\s+THEREFORE,?\s+the\s+(?:Hearing\s+)?Examiner\s+(GRANTS\s+in\s+PART|GRANTS|DENIES)\s+the\s+([^.]{0,80}?)\b(?:Motion|Request)", t, re.I)
+    if m:
+        how = re.sub(r"\s+", " ", m.group(1)).lower()
+        unchanged = re.search(r"in all other respects[^.]{0,80}?remains as issued", t, re.I)
+        value = {"grants in part": "Reconsideration granted in part", "grants": "Reconsideration granted",
+                 "denies": "Reconsideration denied"}[how]
+        if unchanged:
+            value += "; decision otherwise unchanged"
+        add("reconsideration", value, m)
+    return out
 
 
 # ------------------------------------------------------------- meetings

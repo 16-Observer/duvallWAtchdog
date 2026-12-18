@@ -62,6 +62,7 @@ meetings = load("meetings.json", {"upcoming": [], "agendas": []})
 events = load("events.json", [])
 state = load("state.json", {})
 recs = load("records.json", {"requests": [], "drafts": []})
+zoning = load("zoning.json", {"page": None, "documents": [], "meetings": []})
 req_by_id = {r["id"]: r for r in recs["requests"]}
 proj_by_id = {p["id"]: p for p in projects}
 PORTAL_NEW = "https://duvallwa.nextrequest.com/requests/new"
@@ -120,7 +121,7 @@ for p in projects:
     s = p.get("summary") or {}
     p["_units"] = s.get("units") or common(p, "units")
     p["_stories"] = s.get("stories") or common(p, "stories")
-    p["_height"] = s.get("max_height_ft") or (best(p, "height_ft") or {}).get("value")
+    p["_height"] = s.get("max_height_ft") or common(p, "height_ft") or (latest(p, "height_ft") or {}).get("value")
     ex = OrderedDict()
     for x in s.get("requested_exceptions") or []:
         ex[x] = None
@@ -134,7 +135,10 @@ for p in projects:
     p["_comment"] = latest(p, "comment_deadline")
     p["_hearing"] = latest(p, "hearing_date")
     p["_sepa"] = latest(p, "sepa")
-    p["_decision"] = s.get("city_decision") or (latest(p, "decision") or {}).get("value")
+    dec, recon = latest(p, "decision"), latest(p, "reconsideration")
+    p["_decision_fact"] = dec
+    p["_recon_fact"] = recon if recon and (not dec or (recon.get("doc_date") or "") >= (dec.get("doc_date") or "")) else None
+    p["_decision"] = s.get("city_decision") or (dec or {}).get("value")
     p["_zone"] = s.get("zone") or (latest(p, "zone") or {}).get("value")
 
 active = [p for p in projects if p.get("active")]
@@ -186,6 +190,16 @@ def deadline_chip(f, label):
     return f'<a class="{cls}" href="{e(f["doc_url"])}" target="_blank" rel="noopener" title="{e(label)}: source {e(f["doc_name"])}">{fmt(f["value"])}<small>{when}</small></a>'
 
 
+def decision_html(p, short=False):
+    d, r = p.get("_decision_fact"), p.get("_recon_fact")
+    if not d and not r:
+        return e(p["_decision"] or "—")
+    out = a(d["doc_url"], d["value"]) + f' <span class="small muted">{fmt(d.get("doc_date"), short=True)}</span>' if d else ""
+    if r:
+        out += ("<br>" if out else "") + f'<span class="small">{a(r["doc_url"], r["value"])} <span class="muted">{fmt(r.get("doc_date"), short=True)}</span></span>'
+    return out
+
+
 def tracker_rows(ps):
     rows = []
     for p in ps:
@@ -197,11 +211,16 @@ def tracker_rows(ps):
 <td><span class="status">{e(p['status'] or '—')}</span>{f'<div class="small muted">stage: {e(p["stage"])}</div>' if p.get('stage') else ''}</td>
 <td class="num">{e(size_text(p))}</td>
 <td>{ex_html}</td>
-<td>{e(p['_decision'] or '—')}</td>
+<td>{decision_html(p, short=True)}</td>
 <td>{deadline_chip(p['_appeal'], 'Appeal deadline')}</td>
 <td class="num small">{fmt(p.get('last_activity'))}</td>
 </tr>""")
     return "\n".join(rows)
+
+
+FACT_ORDER = ["comment_deadline", "hearing_date", "sepa", "zone", "units", "stories", "height_ft", "exception", "decision", "reconsideration", "appeal_deadline"]
+FACT_LABEL = {"comment_deadline": "comment deadline", "hearing_date": "hearing", "height_ft": "height (ft)", "exception": "exception requested",
+              "appeal_deadline": "appeal deadline", "reconsideration": "reconsideration"}
 
 
 def project_page(p):
@@ -215,8 +234,9 @@ def project_page(p):
         + "".join(f'<li><span class="date">{fmt(d["date"])}</span>{a(d["url"], d["name"])}</li>' for d in ds) + "</ul></details>"
         for i, (fo, ds) in enumerate(by_folder.items()))
     fact_rows = "".join(
-        f'<tr><th>{e(k.replace("_", " "))}</th><td>{e(f["value"])}</td><td class="quote">{e(f["quote"])}<div class="small">{a(f["doc_url"], f["doc_name"])}</div></td></tr>'
-        for k, f in [(f["kind"], f) for f in sorted(p.get("facts", []), key=lambda f: f["kind"])][:40])
+        f'<tr><td class="num small">{fmt(f.get("doc_date"))}</td><th>{e(FACT_LABEL.get(f["kind"], f["kind"].replace("_", " ")))}</th><td>{e(fmt(f["value"]) if f["kind"].endswith(("deadline", "date")) else f["value"])}</td>'
+        f'<td class="quote">{e(f["quote"])}<div class="small">{a(f["doc_url"], f["doc_name"])}</div></td></tr>'
+        for f in sorted(p.get("facts", []), key=lambda f: (f.get("doc_date") or "", FACT_ORDER.index(f["kind"]) if f["kind"] in FACT_ORDER else 99))[-60:])
     ex = "".join(f'<li><strong>{e(k)}</strong>{(" — " + a(v.get("doc_url"), v.get("doc_name"))) if v else ""}</li>' for k, v in p["_exceptions"].items()) or "<li class='muted'>No exceptions found in the documents read so far.</li>"
     mentions = "".join(f'<li><span class="date">{fmt(m["date"])}</span><strong>{e(m["body"])}</strong> {e(m["kind"])}: {e(m["text"][:300])} {a(m["url"], "source")}</li>' for m in sorted(p.get("mentions", []), key=lambda m: m["date"], reverse=True)) or "<li class='muted'>No mentions in agendas or minutes from the past year.</li>"
     shared = f'<p class="note">The city\'s project list links this row to the same document folder as “{e(p["shared_folder_with"])}”. Documents shown may belong to that project.</p>' if p.get("shared_folder_with") else ""
@@ -229,11 +249,11 @@ def project_page(p):
 {shared}{summary}
 {stage_bar(p) if docs else ''}
 <dl class="facts">
-<div><dt>Status (city list)</dt><dd>{e(p['status'] or '—')}</dd></div>
+<div><dt>{'Status (from documents)' if p.get('status_source') == 'documents' else 'Status (city list)'}</dt><dd>{e(p['status'] or '—')}{'<div class="small muted">The city took its project list offline in Dec 2026; this is the last status it published.</div>' if (p.get('status_source') or '').startswith('city list') and p.get('active') else ''}</dd></div>
 <div><dt>Size</dt><dd>{e(size_text(p))}</dd></div>
 <div><dt>Zoning</dt><dd>{e(p['_zone'] or 'not found in documents')} · <a href="{CODE_URL}" target="_blank" rel="noopener">DMC Title 14</a></dd></div>
 <div><dt>SEPA</dt><dd>{e((p['_sepa'] or {}).get('value') or '—')}</dd></div>
-<div><dt>Decision</dt><dd>{e(p['_decision'] or '—')}</dd></div>
+<div><dt>Decision</dt><dd>{decision_html(p)}</dd></div>
 <div><dt>Comment deadline</dt><dd>{deadline_chip(p['_comment'], 'Comment deadline')}</dd></div>
 <div><dt>Hearing</dt><dd>{deadline_chip(p['_hearing'], 'Hearing')}</dd></div>
 <div><dt>Appeal deadline</dt><dd>{deadline_chip(p['_appeal'], 'Appeal deadline')}</dd></div>
@@ -245,7 +265,7 @@ def project_page(p):
 {('<p class="small"><a href="#records">Suggested requests for this project</a></p>') if any(d['project'] == p['id'] and not d.get('already_requested') for d in recs['drafts']) else ''}
 <h3>Documents <span class="muted small">({len(docs)}) · {a(p.get('folder_url'), 'city folder')}</span></h3>{folders or '<p class="muted">No documents posted.</p>'}
 <h3>Extracted facts</h3>
-<p class="small muted">Pulled automatically from the documents. Each row quotes its source.</p>
+<p class="small muted">Oldest first, by the date the document was posted. Pulled from the city's PDFs by pattern-matching rules (no AI); each row quotes the sentence it came from.</p>
 <div class="scroll"><table class="facttable"><tbody>{fact_rows or '<tr><td class="muted">None yet.</td></tr>'}</tbody></table></div>
 </section>"""
 
@@ -279,9 +299,10 @@ def agenda_row(g):
 <td class="small links">{a(g['agenda_url'], 'Agenda')}{' · ' + a(g['minutes_url'], 'Minutes') if g.get('minutes_url') else ''}{' · ' + a(g['video_url'], 'Video') if g.get('video_url') else ''}</td></tr>"""
 
 
+LABEL_EXTRA = {"zoning": "Zoning"}
 ICON = {"documents": "doc", "agenda": "agenda", "minutes": "minutes", "new_project": "new", "status_change": "status"}
 LABEL = {"documents": "Documents", "agenda": "Agenda", "minutes": "Minutes", "new_project": "New project", "status_change": "Status",
-         "records_request": "Records request", "records_released": "Records released"}
+         "records_request": "Records request", "records_released": "Records released", "zoning": "Zoning"}
 
 
 def alert_list(evs, limit=None):
@@ -290,7 +311,7 @@ def alert_list(evs, limit=None):
         proj = f' <a href="#p-{e(ev["project"])}" class="small">project page</a>' if ev.get("project") else ""
         out.append(f"""<li class="alert t-{e(ev['type'])}"><span class="date">{fmt(ev['date'])}</span>
 <span class="kindtag">{e(LABEL.get(ev['type'], ev['type']))}</span>
-<div>{a(ev.get('url'), ev['title'])}{proj}{f'<div class="small muted">{e(ev["detail"])}</div>' if ev.get('detail') else ''}</div></li>""")
+<div>{a(ev.get('url'), ev['title'])}{proj}{f'<div class="small muted">{e(ev["detail"])}</div>' if ev.get('detail') else ''}{'<div class="small muted">Added in the 2026 catch-up</div>' if ev.get('backfill') else ''}</div></li>""")
     return "\n".join(out) or "<li class='muted'>No alerts yet.</li>"
 
 
@@ -301,10 +322,51 @@ def act_now():
 <span class="notice-label">{e(d['label'])}</span>
 <span class="notice-date">{fmt(d['date'])}</span>
 <span class="notice-days">{days_until(d['date'])} days</span>
-<span class="notice-proj">{e(d['project']['name'])} <span class="fileno">{e(d['project']['file_numbers'][0])}</span>
+<span class="notice-proj">{e(d['project']['name'])} <span class="fileno">{e((d['project']['file_numbers'] or [''])[0])}</span>
 {f'<span class="notice-basis">Computed: {e(d["fact"]["computed"])} (the order states the rule, not a date). Confirm with the city clerk.</span>' if d['fact'].get('computed') else ''}</span></a>""" for d in deadlines[:8])
 
 
+def zoning_view():
+    z = zoning or {}
+    pg = z.get("page") or {}
+    goals = "".join(f"<li>{e(g)}</li>" for g in pg.get("goals", [])[:8])
+    notices = "".join(f'<p class="note">{e(n)}</p>' for n in pg.get("notices", []))
+    secs = ""
+    for sec in pg.get("sections", []):
+        items = "".join(
+            f'<li><span class="date">{fmt(i.get("date"))}</span><span>{e(i["text"])}'
+            + (' <span class="small">' + " · ".join(a(l["url"], l["text"] if l["text"] not in ("link",) else "document") for l in i["links"][:6]) + "</span>" if i["links"] else "")
+            + "</span></li>" for i in sec["items"])
+        secs += f'<h3>{e(sec["heading"] or "Latest drafts and notices")}</h3><ul class="timeline">{items}</ul>'
+    imgs = " · ".join(a(BASE_URL + i["url"] if i["url"].startswith("/") else i["url"], i["alt"]) for i in pg.get("images", []) if i.get("alt"))
+    docs = sorted(z.get("documents", []), key=lambda d: (d.get("date") or "", d["name"]), reverse=True)
+    doc_html = "".join(f'<li><span class="date">{fmt(d["date"])}</span>{a(d["url"], d["name"])}</li>' for d in docs)
+    meet = ""
+    for m in sorted(z.get("meetings", []), key=lambda m: m["date"], reverse=True):
+        inner = "".join(f"<li>{e(i)}</li>" for i in m["items"][:8])
+        inner = f'<ul class="lu">{inner}</ul>' if inner else ""
+        if m["passages"]:
+            inner += f'<details><summary>From the minutes ({len(m["passages"])})</summary>' + "".join(
+                f'<blockquote>{e(h["text"])}{"<footer>Vote: " + e(h["vote"]) + "</footer>" if h.get("vote") else ""}</blockquote>' for h in m["passages"]) + "</details>"
+        links = a(m["agenda_url"], "Agenda") + (" · " + a(m["minutes_url"], "Minutes") if m.get("minutes_url") else "") + (" · " + a(m["video_url"], "Video") if m.get("video_url") else "")
+        meet += f'<tr><td class="num">{fmt(m["date"])}</td><td><strong>{e(m["body"])}</strong>{inner}</td><td class="small links">{links}</td></tr>'
+    return f"""<section id="zoning" class="view" data-view>
+<h2 class="sec">Zoning &amp; code changes</h2>
+<div class="prose small"><p>Duvall is rewriting its zoning code (DMC Title 14) and design standards (DMC 14.34) after an appeal of its Comprehensive Plan. The Planning Commission reviews drafts and makes a recommendation; the City Council adopts them by ordinance.
+Sources: the city's {a(pg.get("url") or BASE_URL + "/536/Zoning-Code-Amendments", "Zoning Code Amendments page")}, the "2026 Comp Plan and Title 14 Amendments" document folder, and {TODAY.year} agendas and minutes.</p></div>
+{notices}
+{('<h3>What the city says the changes must do</h3><ul class="plain">' + goals + '</ul>') if goals else ''}
+{('<p class="small">City diagrams: ' + imgs + '</p>') if imgs else ''}
+{secs}
+<h3>Zoning items in {TODAY.year} meetings <span class="count">{len(z.get("meetings", []))}</span></h3>
+<p class="small muted">Agenda lines and minutes passages that mention zoning, Title 14, the Comprehensive Plan, design standards, density, middle housing, ADUs or code amendments.</p>
+<div class="scroll"><table class="agendas"><tbody>{meet or '<tr><td class="muted">None found.</td></tr>'}</tbody></table></div>
+<h3>Amendment documents <span class="muted small">({len(docs)}), newest first</span></h3>
+<ul class="docs">{doc_html or '<li class="muted">None posted.</li>'}</ul>
+</section>"""
+
+
+BASE_URL = "https://www.duvallwa.gov"
 kinds = Counter(p["kind"] for p in active)
 land_use_agendas = [g for g in agendas if g.get("land_use_items") or g.get("passages")]
 updated = state.get("updated") or TODAY.isoformat()
@@ -316,7 +378,7 @@ body = f"""
 <header class="masthead"><div class="wrap">
 <div class="brand"><h1><a href="#home"><img src="assets/logo.webp" width="1774" height="887" alt="duvallWAtch.dog"></a></h1>
 <p>Every development project, notice, deadline and meeting from the City of Duvall's public records, in one place. Updated {fmt(updated)}.</p></div>
-<nav><a href="#home">Overview</a><a href="#projects">Projects</a><a href="#meetings">Meetings</a><a href="#records">Records</a><a href="#alerts">Alerts</a><a href="#about">About</a></nav>
+<nav><a href="#home">Overview</a><a href="#projects">Projects</a><a href="#meetings">Meetings</a><a href="#zoning">Zoning</a><a href="#records">Records</a><a href="#alerts">Alerts</a><a href="#about">About</a></nav>
 </div></header>
 <main class="wrap">
 <p class="kindness" role="note"><span aria-hidden="true">♥</span> Be kind to your local government officials.</p>
@@ -353,6 +415,8 @@ body = f"""
 <div class="scroll"><table class="agendas"><tbody>{''.join(agenda_row(g) for g in agendas)}</tbody></table></div>
 </section>
 
+{zoning_view()}
+
 <section id="alerts" class="view" data-view>
 <h2 class="sec">All alerts</h2><p class="small"><a href="feed.xml">RSS feed</a>. To get these by email, connect the feed to an RSS-to-email service.</p>
 <ul class="alerts">{alert_list(events)}</ul>
@@ -377,10 +441,12 @@ body = f"""
 <div class="prose">
 <p>This is an unofficial, automated tracker. It is not run by the City of Duvall. Twice a day it reads public pages on duvallwa.gov and turns them into the views here.</p>
 <ul>
-<li><strong>Projects:</strong> the city's Current Development Projects list, and each project's document folder.</li>
+<li><strong>Projects:</strong> each project's folder in the city's Document Center (Planning Projects). The city took its Current Development Projects list offline in December 2026, so statuses shown are the last ones it published; projects added since then show the latest stage their documents have reached.</li>
 <li><strong>Deadlines and facts:</strong> read from notices, staff reports and decisions. The rules look for the city's own wording, such as "Appeal Deadline: November 21, 2025". Every fact links to its source document.</li>
 <li><strong>Meetings:</strong> the Agenda Center (agendas, minutes, video) and the city calendar.</li>
+<li><strong>Zoning &amp; code changes:</strong> the city's Zoning Code Amendments page, the amendments document folder, and agenda and minutes text that mentions zoning.</li>
 </ul>
+<p><strong>Nothing on this site is written by AI.</strong> Every listing, date and quote is copied from a city page or PDF by fixed pattern-matching rules, and links to its source. The suggested records requests are fill-in-the-blank templates. Alerts marked "Added in the 2026 catch-up" were filled in afterward for filings from earlier in the year.</p>
 <p>Automated extraction makes mistakes. Before you act on a deadline, confirm it in the linked document or with the city clerk. Appeal rules are set by the Duvall Municipal Code (DMC 14.08 and 2.30) and RCW 36.70C.</p>
 <p><strong>Not covered yet:</strong> the city's OpenGov permit portal (building permits), the state SEPA register, and comparing each request against the zoning limits for its parcel.</p>
 </div>
@@ -411,7 +477,7 @@ shutil.copytree(os.path.join(os.path.dirname(__file__), "assets"), os.path.join(
 
 # ------------------------------------------------------------------ RSS
 items = []
-for ev in events[:100]:
+for ev in [x for x in events if not x.get("backfill")][:100]:
     link = ev.get("url") or SITE_URL
     pub = datetime.fromisoformat(ev["found"]).replace(hour=12, tzinfo=timezone.utc)
     items.append(f"<item><title>{e(ev['title'])}</title><link>{e(link)}</link><guid isPermaLink=\"false\">{e(ev['id'])}</guid>"

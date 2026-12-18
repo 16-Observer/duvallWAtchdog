@@ -32,18 +32,6 @@
    "docs_ok": true
   },
   {
-   "id": "26-444",
-   "date": "2026-12-10",
-   "due": "2027-01-09",
-   "state": "Open",
-   "department": "City Clerk's Office",
-   "text": "Under the Washington Public Records Act, RCW 42.56, I request AI chatbot conversations concerning government functions in the City of Duvall, from October 7, 2025 through October 17, 2026, on accounts used by the following people: - Larissa Grundell; - City Administrator Cynthia McNabb; and - any employee who drafted or made substantial written contributions to any of these laws: 1. Ordinance No. 1355 (new rules for city public property and parks: no camping or overnight vehicle use, storage of property, park hours), adopted August 18, 2026 2. Ordinance No. 1350 (rewrite of Title 9 water, sewer, stormwater and utility billing, including shutoff notices), adopted April 7, 2026 3. Ordinance No",
-   "url": "https://duvallwa.nextrequest.com/requests/26-444",
-   "projects": [],
-   "documents": [],
-   "docs_ok": true
-  },
-  {
    "id": "26-431",
    "date": "2026-12-03",
    "due": "2027-01-03",
@@ -66,13 +54,7 @@
    "projects": [
     "spr18-005",
     "spr-25-1",
-    "su18-004",
-    "spr-24-2",
-    "su21-001",
-    "su18-005",
-    "spr-23-2",
-    "spr20-005",
-    "spr02-005"
+    "spr-24-2"
    ],
    "documents": [],
    "docs_ok": true
@@ -180,18 +162,6 @@
    "department": "City Clerk's Office",
    "text": "Under RCW 42.56, I request electronic copies of all emails, Microsoft Teams or other chat messages, text messages (including on personal devices used for City business), calendar entries, and meeting notes from September 1, 2025 to the present, sent or received by Avril Baty, Morgan Dorner, Larissa Grundell, Cynthia McNabb, Troy Davis, Maddie Lorentsen, the Mayor, or any Councilmember, that discuss whether any of the following provisions of CA26-005 or CA26-001 are required by state law, by the Department of Commerce, or by the City's agreement or work program with Commerce, or are instead optional or discretionary: - increases to maximum building height in any zone - removal or retention of",
    "url": "https://duvallwa.nextrequest.com/requests/26-410",
-   "projects": [],
-   "documents": [],
-   "docs_ok": true
-  },
-  {
-   "id": "26-408",
-   "date": "2026-11-19",
-   "due": "2026-12-19",
-   "state": "Waiting for requester",
-   "department": "City Clerk's Office",
-   "text": "At the November 18, 2026 Planning Commission meeting, staff stated that at the November 17 City Council meeting, the Council voted not to request an extension from the Department of Commerce. I attended the November 17 regular meeting and have reviewed the Committee of the Whole workshop recording. The published agenda contains no item related to a Commerce extension, and I did not observe any motion or vote on this matter in either session. I respectfully request clarification on the following: 1. When, where, and how was the decision not to request an extension made? Please identify the meeting, agenda item, motion, and vote count. 2. Was this matter discussed or decided during the Novembe",
-   "url": "https://duvallwa.nextrequest.com/requests/26-408",
    "projects": [],
    "documents": [],
    "docs_ok": true
@@ -358,18 +328,6 @@
    "department": "City Clerk's Office",
    "text": "Hi, I'm following up on a request I made on 10/30. I requested all comment letters received related to the SEPA comment period on Title 14 and Comp Plan Amendments, SEPA File No. 202603486. Could I please get an update on the status of that request? Thanks so much, Betsy MacWhinney",
    "url": "https://duvallwa.nextrequest.com/requests/26-385",
-   "projects": [],
-   "documents": [],
-   "docs_ok": true
-  },
-  {
-   "id": "26-376",
-   "date": "2026-11-04",
-   "due": "2026-12-04",
-   "state": "Closed",
-   "department": "City Clerk's Office",
-   "text": "My request, however, concerns whether the identified discrepancies warrant withdrawal of the DNS under WAC 197-11-340(3)(a)(iii), which addresses a DNS procured by misrepresentation or lack of material disclosure. WAC 197-11-340(3)(b) expressly limits withdrawal based on significant new information once a nonexempt license has been issued for a private project. That limitation refers specifically to subsection (3)(a)(ii); it does not expressly extend to the separate ground of misrepresentation or lack of material disclosure under subsection (3)(a)(iii). Please clarify the basis for the City’s response: Has the City evaluated the discrepancies identified in my request under WAC 197-11-340(3)(",
-   "url": "https://duvallwa.nextrequest.com/requests/26-376",
    "projects": [],
    "documents": [],
    "docs_ok": true
@@ -840,24 +798,6 @@
    "docs_ok": true
   },
   {
-   "id": "26-307",
-   "date": "2026-10-01",
-   "due": "2026-10-31",
-   "state": "Closed",
-   "department": "City Clerk's Office",
-   "text": "To the City Clerk as Public Records Officer, please treat this section as a request for: The spreadsheet or workbook behind the September 15 capacity slides, including capacity by income level for both the December 2025 and August 2026 analyses, and a list of the parcels counted, including any city-owned parcels; Documentation of which projects are counted as \"pipeline\" in the August 2026 figures, and whether pipeline units count as capacity; The source and calculation for the figure of 780 units built from 2020 to 2024 used in the December 2025 BERK analysis (the state's own count for that period is 380 completed, and the City's plan appendix uses 433); The City's displacement risk analysis",
-   "url": "https://duvallwa.nextrequest.com/requests/26-307",
-   "projects": [],
-   "documents": [
-    {
-     "title": "Email from Joshua Nathan and Reed Doyle.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-307/5dc4ac26-7e50-4d8a-ab61-5b019e20a982.pdf",
-     "uploaded": "10/01/2026"
-    }
-   ],
-   "docs_ok": true
-  },
-  {
    "id": "26-302",
    "date": "2026-09-30",
    "due": "2026-10-30",
@@ -997,144 +937,6 @@
      "title": "FianlPlatReview1.DOC",
      "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-285/8ed71373-c67b-41a1-9627-f6708dba2a27.DOC",
      "uploaded": "09/23/2026"
-    }
-   ],
-   "docs_ok": true
-  },
-  {
-   "id": "26-284",
-   "date": "2026-09-19",
-   "due": "2026-10-19",
-   "state": "Closed",
-   "department": "City Clerk's Office",
-   "text": "Dates requested: July 1, 2026 through September 19, 2026. Please produce all records prepared, owned, used, received, transmitted, or retained by the City of Duvall concerning the 2026 Farm, Forest, & Fish Festival and the circumstances that affected whether the event could occur as scheduled. This request specifically includes, but is not limited to: All email communications, including complete email chains, replies, forwards, attachments, embedded files, images, and linked documents, concerning the Festival. All internal communications between City employees, officials, elected officials, departments, contractors, consultants, or legal representatives concerning: the Farm, Forest, & Fish F",
-   "url": "https://duvallwa.nextrequest.com/requests/26-284",
-   "projects": [],
-   "documents": [
-    {
-     "title": "Fw_ CANCELED! Farm_ Forest_ and Fish Festival.msg",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-284/70a13389-d333-4ca0-95c8-36e8bdec7b01.msg",
-     "uploaded": "10/14/2026"
-    },
-    {
-     "title": "Fw_ Farm_ Forest & Fish Festival.msg",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-284/2f23bc01-85ee-4246-856b-945d7df38f2b.msg",
-     "uploaded": "10/14/2026"
-    },
-    {
-     "title": "2.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-284/f7b79b11-88e0-40b1-803f-e0a0d5674d30.pdf",
-     "uploaded": "10/14/2026"
-    },
-    {
-     "title": "3.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-284/b6765377-ec9d-4b36-bf81-4643dda89af0.pdf",
-     "uploaded": "10/14/2026"
-    },
-    {
-     "title": "4.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-284/caa37512-e9b1-42a7-8036-a9815d554bc3.pdf",
-     "uploaded": "10/14/2026"
-    },
-    {
-     "title": "5.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-284/ddfd3e8f-5db4-427c-9c2e-df534f491c2b.pdf",
-     "uploaded": "10/14/2026"
-    },
-    {
-     "title": "7.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-284/d35f5725-fc9d-4efd-bb9e-d1ce386f3887.pdf",
-     "uploaded": "10/14/2026"
-    },
-    {
-     "title": "6.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-284/c91a5a2c-65dc-4238-ad6f-c286836fcb1c.pdf",
-     "uploaded": "10/14/2026"
-    },
-    {
-     "title": "8.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-284/43d7638c-6ca0-477d-9caa-122a7030f734.pdf",
-     "uploaded": "10/14/2026"
-    },
-    {
-     "title": "10.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-284/d51156e9-048a-4414-9179-09d989dcb4aa.pdf",
-     "uploaded": "10/14/2026"
-    },
-    {
-     "title": "9.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-284/95cf6f6c-34f7-4e38-abf6-1141f22be5af.pdf",
-     "uploaded": "10/14/2026"
-    },
-    {
-     "title": "11.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-284/303f3c81-d2f6-4067-95fe-c7ef1d56ea08.pdf",
-     "uploaded": "10/14/2026"
-    },
-    {
-     "title": "12.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-284/2d75bd74-088f-447c-aa33-16bc3d4146f4.pdf",
-     "uploaded": "10/14/2026"
-    },
-    {
-     "title": "13.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-284/33701b67-e9db-4397-9279-365506ca4976.pdf",
-     "uploaded": "10/14/2026"
-    },
-    {
-     "title": "14.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-284/d60903a0-fd06-4c3c-bbe6-2c5a7c5e8602.pdf",
-     "uploaded": "10/14/2026"
-    },
-    {
-     "title": "16.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-284/6eb7caa8-d62f-4aca-99d0-a6697823be79.pdf",
-     "uploaded": "10/14/2026"
-    },
-    {
-     "title": "15.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-284/09fe4c64-fab6-4a55-a54d-ffa65e7d7e4e.pdf",
-     "uploaded": "10/14/2026"
-    },
-    {
-     "title": "17.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-284/ba16ca86-ae98-4a3c-baec-31582516fef3.pdf",
-     "uploaded": "10/14/2026"
-    },
-    {
-     "title": "Mail - Rita Moreno - Outlook.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-284/bac80338-cf8e-48b6-81da-a69293d284fa.pdf",
-     "uploaded": "10/14/2026"
-    },
-    {
-     "title": "Email String re FFF.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-284/70eb8ea4-6e0f-49aa-81d2-11fca8c23553.pdf",
-     "uploaded": "10/14/2026"
-    },
-    {
-     "title": "Re_ CANCELED! Farm, Forest, and Fish Festival - Cynthia McNabb - Outlook.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-284/146706a7-db53-4a97-9b39-e272c37da67d.pdf",
-     "uploaded": "10/14/2026"
-    },
-    {
-     "title": "Re_ Farm Forest Fish Festival - Cynthia McNabb - Outlook.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-284/a12894f9-7909-4cfd-9edf-182d9744bb44.pdf",
-     "uploaded": "10/14/2026"
-    },
-    {
-     "title": "Screenshot 2026-09-30 103425.png",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-284/117fd2e6-6826-479b-91ff-11a44db14717.png",
-     "uploaded": "10/14/2026"
-    },
-    {
-     "title": "Screenshot 2026-09-30 103615.png",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-284/ded7b81b-4390-427f-a8e9-ba322646a125.png",
-     "uploaded": "10/14/2026"
-    },
-    {
-     "title": "Sent Items - Cynthia McNabb - Outlook.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-284/de3dd9d2-c31b-4ae8-9225-2a4f74ccaa66.pdf",
-     "uploaded": "10/14/2026"
     }
    ],
    "docs_ok": true
@@ -1650,9 +1452,7 @@
    "department": "City Clerk's Office",
    "text": "Please provide the following records: 1. 1995 Roadway and Development Standards The complete City of Duvall roadway, subdivision, and/or development design standards in effect on May 10, 1995, including all provisions defining or governing a “local access roadway” and any standards concerning: maximum number of lots or dwelling units served; and maximum or recommended average daily traffic (ADT). 2. Ordinance No. 761 / June 1995 Development Design Standards Please provide Ordinance No. 761 (1995) in its entirety, including Exhibit A and all exhibits, attachments, appendices, tables, and documents incorporated by reference, as well as the complete Development Design Standards adopted by Ordin",
    "url": "https://duvallwa.nextrequest.com/requests/26-250",
-   "projects": [
-    "su07-006"
-   ],
+   "projects": [],
    "documents": [
     {
      "title": "286th Ave NE (facing North).pdf",
@@ -2441,144 +2241,6 @@
    "docs_ok": true
   },
   {
-   "id": "26-154",
-   "date": "2026-05-28",
-   "due": "2026-06-27",
-   "state": "Closed",
-   "department": "City Clerk's Office",
-   "text": "I am the owner of parcel 213190-0180 (Lot 18, Duvall Sunset Heights Addition), located on NE 144th PL. I am currently preparing for a detached garage project and have commissioned a professional Sensitive Areas Study as required by DMC Chapter 14.42. The property contains a drainage ditch on the north side that feeds into Coe-Clemmons Creek Tributary 2, as well as a wetland at the south (rear) end. I have some questions regarding whether the on-site ditch has been classified as a regulated stream/fish & wildlife habitat conservation area or as a non-regulated artificial drainage feature. To help inform the study and my permit planning, I am respectfully requesting any available information t",
-   "url": "https://duvallwa.nextrequest.com/requests/26-154",
-   "projects": [],
-   "documents": [
-    {
-     "title": "Approval Step_ Administrative Review.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-154/8c3cba58-05ee-4a80-bdc9-9585634fda38.pdf",
-     "uploaded": "05/29/2026"
-    },
-    {
-     "title": "Kiral Property Preapp Exhibit.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-154/815e1dae-71f3-42a1-861f-1053f4d5a770.pdf",
-     "uploaded": "05/29/2026"
-    },
-    {
-     "title": "Kiral_Property_response_memo_06282023_Wed_Jun_25_2025_09-04-03.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-154/a5517b05-7049-4441-8cf5-87389fd86432.pdf",
-     "uploaded": "05/29/2026"
-    },
-    {
-     "title": "Seese 2018 CAR.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-154/6df43b70-c457-400e-be7a-bad58cf61842.pdf",
-     "uploaded": "05/29/2026"
-    },
-    {
-     "title": "Seese_2021_CAR_Review_Sat_Oct_21_2023_at_09-28-01.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-154/69b1f73f-e9a7-458e-a393-0a74cd893134.pdf",
-     "uploaded": "05/29/2026"
-    },
-    {
-     "title": "Judd Full Rpt (2).pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-154/46306b67-4e83-470d-b3a8-d30e35c97848.pdf",
-     "uploaded": "05/29/2026"
-    },
-    {
-     "title": "Kiral Judd CAR 2021.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-154/b53aa0f9-8349-4bb0-a1da-d7d22da619e0.pdf",
-     "uploaded": "05/29/2026"
-    },
-    {
-     "title": "Kiral Short Plat_PA-25-5_20250530_Pre-Application Review 1 Comments.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-154/43d7c2f0-2688-47b6-878a-9bf16577c16b.pdf",
-     "uploaded": "05/29/2026"
-    },
-    {
-     "title": "16219 - SWPPP.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-154/a3085531-2671-4b50-a735-c33917c4f5b9.pdf",
-     "uploaded": "05/29/2026"
-    },
-    {
-     "title": "Exhibit 23_SEPA Checklist.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-154/a5b279fe-f71b-4850-a46d-8f0dbc587b0b.pdf",
-     "uploaded": "05/29/2026"
-    },
-    {
-     "title": "Exhibit 24_Sensitive Area Study_Mitigation Plan.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-154/88f11f14-16f8-4d64-8f3c-be29566e725c.pdf",
-     "uploaded": "05/29/2026"
-    },
-    {
-     "title": "Exhibit 25_Wetland Hydrology Analysis.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-154/ac98a703-ea4b-455a-9525-30c4dfcdafa0.pdf",
-     "uploaded": "05/29/2026"
-    },
-    {
-     "title": "Exhibit 32_Boundary and Topographic Survey.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-154/2b427ee4-296a-4ec1-ba23-855d6ed2f624.pdf",
-     "uploaded": "05/29/2026"
-    },
-    {
-     "title": "Exhibit 33_Offsite Topo North.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-154/cf5ed438-1ca7-468e-9b9a-724f42f35bb2.pdf",
-     "uploaded": "05/29/2026"
-    },
-    {
-     "title": "Exhibit 34_Off-Site Topo Survey N of 143rd.PDF",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-154/b80e4519-c34d-449b-8c88-06be546b4393.PDF",
-     "uploaded": "05/29/2026"
-    },
-    {
-     "title": "Exhibit 35_Off-Site Ditch Survey.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-154/28d11793-05a6-4562-bcca-4da5b85b1150.pdf",
-     "uploaded": "05/29/2026"
-    },
-    {
-     "title": "16219 Rio Vista Asbuilts 2022-07-13.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-154/017885f1-3f5f-411a-a3af-38c51fa251c6.pdf",
-     "uploaded": "05/29/2026"
-    },
-    {
-     "title": "Exhibit 37_Preliminary TIR Addendum.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-154/6ffdce7f-4743-46e5-9462-721e18088611.pdf",
-     "uploaded": "05/29/2026"
-    },
-    {
-     "title": "Exhibit 56_SEPA.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-154/536189a9-dd93-449d-b108-275f3d65fa71.pdf",
-     "uploaded": "05/29/2026"
-    },
-    {
-     "title": "Exhibit 61_ESA Peer Review Ltr..pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-154/7e842240-fc11-436d-bcf5-40daf55cfa61.pdf",
-     "uploaded": "05/29/2026"
-    },
-    {
-     "title": "20191017 Approved CD_Rio Vista_revisions.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-154/101e8f4e-7c44-4569-ace0-068bbbed3ef8.pdf",
-     "uploaded": "05/29/2026"
-    },
-    {
-     "title": "Exhibit 63_SDA Peer Review Ltr..pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-154/cffccadc-efd9-4f25-b144-e3085093d629.pdf",
-     "uploaded": "05/29/2026"
-    },
-    {
-     "title": "Exhibit 6_Engineering Plan Set Cover Sheet.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-154/f1724548-0fc3-4cca-9ab2-787253d9d7b0.pdf",
-     "uploaded": "05/29/2026"
-    },
-    {
-     "title": "Exhibit 8_Road and Storm Drainage Profiles.pdf",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-154/e04ae4d2-167d-4a91-931c-e2d49673e7c5.pdf",
-     "uploaded": "05/29/2026"
-    },
-    {
-     "title": "FW Rio Vista Vault Dispersion Trench.msg",
-     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-154/b1442856-c3c2-4323-9a24-6ccb68de8654.msg",
-     "uploaded": "05/29/2026"
-    }
-   ],
-   "docs_ok": true
-  },
-  {
    "id": "26-150",
    "date": "2026-05-21",
    "due": "2026-06-20",
@@ -2709,18 +2371,6 @@
      "uploaded": "04/10/2026"
     }
    ],
-   "docs_ok": true
-  },
-  {
-   "id": "26-71",
-   "date": "2026-03-05",
-   "due": "2026-04-04",
-   "state": "Closed",
-   "department": "City Clerk's Office",
-   "text": "To Whom It May Concern, Pursuant to the applicable public records law, I respectfully request access to and copies of records maintained by your office related to property-related and building/code enforcement activity for all properties within your jurisdiction. Specifically, I am requesting any and all records created, opened, updated, or maintained within the last 30 days from the date this request is received, including but not limited to: - Code enforcement or building inspection violations - Property maintenance violations - Unsafe, substandard, or uninhabitable structure violations - Notices of violation, citations, complaints, warnings, or enforcement actions - Case logs, databases, ",
-   "url": "https://duvallwa.nextrequest.com/requests/26-71",
-   "projects": [],
-   "documents": [],
    "docs_ok": true
   },
   {
@@ -4127,6 +3777,38 @@
    "portal": "https://duvallwa.nextrequest.com/requests/new"
   },
   {
+   "id": "big-rock-subdivision-comments",
+   "project": "big-rock-subdivision",
+   "title": "Public comments on Big Rock Subdivision",
+   "text": "Under the Public Records Act, RCW 42.56, I request electronic copies of all public comment letters and emails received by the City regarding Big Rock Subdivision (Big Rock Subdivision), including comments submitted during the Notice of Application and SEPA comment periods, and any staff responses to those comments. Electronic delivery through NextRequest is preferred.",
+   "already_requested": null,
+   "portal": "https://duvallwa.nextrequest.com/requests/new"
+  },
+  {
+   "id": "big-rock-subdivision-correspondence",
+   "project": "big-rock-subdivision",
+   "title": "Correspondence on Big Rock Subdivision",
+   "text": "Under the Public Records Act, RCW 42.56, I request electronic copies of all correspondence (email, letters and meeting notes) between City of Duvall staff or consultants and the applicant, its agents or consultants regarding Big Rock Subdivision (Big Rock Subdivision) at the project site, from 2026-12-08 to the present. Please include attachments. Electronic delivery through NextRequest is preferred. If any record is withheld or redacted, please identify the exemption relied on.",
+   "already_requested": null,
+   "portal": "https://duvallwa.nextrequest.com/requests/new"
+  },
+  {
+   "id": "bu-short-plat-comments",
+   "project": "bu-short-plat",
+   "title": "Public comments on Bu Short Plat",
+   "text": "Under the Public Records Act, RCW 42.56, I request electronic copies of all public comment letters and emails received by the City regarding Bu Short Plat (OC-24-2), including comments submitted during the Notice of Application and SEPA comment periods, and any staff responses to those comments. Electronic delivery through NextRequest is preferred.",
+   "already_requested": null,
+   "portal": "https://duvallwa.nextrequest.com/requests/new"
+  },
+  {
+   "id": "bu-short-plat-correspondence",
+   "project": "bu-short-plat",
+   "title": "Correspondence on Bu Short Plat",
+   "text": "Under the Public Records Act, RCW 42.56, I request electronic copies of all correspondence (email, letters and meeting notes) between City of Duvall staff or consultants and the applicant, its agents or consultants regarding Bu Short Plat (OC-24-2) at the project site, from 2024-11-15 to the present. Please include attachments. Electronic delivery through NextRequest is preferred. If any record is withheld or redacted, please identify the exemption relied on.",
+   "already_requested": null,
+   "portal": "https://duvallwa.nextrequest.com/requests/new"
+  },
+  {
    "id": "spr-25-4-comments",
    "project": "spr-25-4",
    "title": "Public comments on Jain Society",
@@ -4163,6 +3845,22 @@
    "portal": "https://duvallwa.nextrequest.com/requests/new"
   },
   {
+   "id": "ridge-at-big-rock-commercial-lot-5-comments",
+   "project": "ridge-at-big-rock-commercial-lot-5",
+   "title": "Public comments on Ridge at Big Rock Commercial Lot 5",
+   "text": "Under the Public Records Act, RCW 42.56, I request electronic copies of all public comment letters and emails received by the City regarding Ridge at Big Rock Commercial Lot 5 (Ridge at Big Rock Commercial Lot 5), including comments submitted during the Notice of Application and SEPA comment periods, and any staff responses to those comments. Electronic delivery through NextRequest is preferred.",
+   "already_requested": null,
+   "portal": "https://duvallwa.nextrequest.com/requests/new"
+  },
+  {
+   "id": "ridge-at-big-rock-commercial-lot-5-correspondence",
+   "project": "ridge-at-big-rock-commercial-lot-5",
+   "title": "Correspondence on Ridge at Big Rock Commercial Lot 5",
+   "text": "Under the Public Records Act, RCW 42.56, I request electronic copies of all correspondence (email, letters and meeting notes) between City of Duvall staff or consultants and the applicant, its agents or consultants regarding Ridge at Big Rock Commercial Lot 5 (Ridge at Big Rock Commercial Lot 5) at the project site, from 2025-05-20 to the present. Please include attachments. Electronic delivery through NextRequest is preferred. If any record is withheld or redacted, please identify the exemption relied on.",
+   "already_requested": null,
+   "portal": "https://duvallwa.nextrequest.com/requests/new"
+  },
+  {
    "id": "spr-25-5-comments",
    "project": "spr-25-5",
    "title": "Public comments on Versa Sports Center",
@@ -4174,15 +3872,7 @@
    "id": "spr-25-5-correspondence",
    "project": "spr-25-5",
    "title": "Correspondence on Versa Sports Center",
-   "text": "Under the Public Records Act, RCW 42.56, I request electronic copies of all correspondence (email, letters and meeting notes) between City of Duvall staff or consultants and the applicant, its agents or consultants regarding Versa Sports Center (SPR-25-5) at 14001 271ST AVE NE, from 2025-08-07 to the present. Please include attachments. Electronic delivery through NextRequest is preferred. If any record is withheld or redacted, please identify the exemption relied on.",
-   "already_requested": null,
-   "portal": "https://duvallwa.nextrequest.com/requests/new"
-  },
-  {
-   "id": "spr-25-5-exceptions",
-   "project": "spr-25-5",
-   "title": "Basis for exceptions on Versa Sports Center",
-   "text": "Under the Public Records Act, RCW 42.56, I request electronic copies of records the City relied on in reviewing the requested exceptions for Versa Sports Center (SPR-25-5), namely Conditional use permit: staff analysis and memos, Design Review Committee notes, correspondence with the applicant about these requests, and any drafts of the staff report sections addressing them. Electronic delivery through NextRequest is preferred.",
+   "text": "Under the Public Records Act, RCW 42.56, I request electronic copies of all correspondence (email, letters and meeting notes) between City of Duvall staff or consultants and the applicant, its agents or consultants regarding Versa Sports Center (SPR-25-5) at 14001 271ST AVE NE, from 2026-07-06 to the present. Please include attachments. Electronic delivery through NextRequest is preferred. If any record is withheld or redacted, please identify the exemption relied on.",
    "already_requested": null,
    "portal": "https://duvallwa.nextrequest.com/requests/new"
   }

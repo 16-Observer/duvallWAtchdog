@@ -41,7 +41,7 @@ def redact(text, keep_addresses=()):
 def match_projects(text, projects):
     hits = []
     for p in projects:
-        terms = list(p["file_numbers"]) + [p["file_numbers"][0].replace("-", " ")]
+        terms = list(p["file_numbers"]) + [f.replace("-", " ") for f in p["file_numbers"][:1]]
         name = re.sub(r"\s*\(.*\)", "", p["name"]).strip()
         if len(name) > 8:
             terms.append(name)
@@ -54,7 +54,7 @@ def match_projects(text, projects):
 
 # ---------------------------------------------------------------- drafting
 def _fileno(p):
-    return " / ".join(p["file_numbers"])
+    return " / ".join(p["file_numbers"]) or p["name"]
 
 
 TEMPLATES = {

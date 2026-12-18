@@ -7,7 +7,8 @@ council/commission meetings in Duvall, WA. It reads only public pages on duvallw
 
 | Source on duvallwa.gov | How it's read | What you get |
 |---|---|---|
-| `/352/Current-Development-Projects` | HTML table | Every project: file no., name, address, city status |
+| Document Center → "Planning Projects" | The site's own public JSON endpoints | Every project folder. The city took its `/352/Current-Development-Projects` list offline in Dec 2026; the tracker still uses it if it comes back, and otherwise keeps the last status it published |
+| `/536/Zoning-Code-Amendments` + the "2026 Comp Plan and Title 14 Amendments" folder | HTML + JSON | Zoning code rewrite: council timeline, drafts, SEPA notices, and zoning items from this year's agendas and minutes |
 | Document Center (per-project folders) | The site's own public JSON endpoints | Every document, its posting date, and its stage (the city files them in subfolders like "Notice of Application", "Public Hearing", "Notice of Decision") |
 | Notices, staff reports, decisions (PDF) | Text extraction plus rules | Appeal and comment deadlines, hearing dates, SEPA determination, departures/variances/CUPs requested, stories, height, units, zone, decision. Each fact quotes its source sentence. |
 | `/AgendaCenter` | HTML + agenda/minutes PDFs | Every agenda, minutes and video link; land-use agenda items flagged; minutes passages about land use, with the motion/vote |
