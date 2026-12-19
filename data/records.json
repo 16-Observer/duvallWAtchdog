@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "requests": [
   {
    "id": "26-452",
    "date": "2026-12-18",
-   "due": "2027-01-17",
-   "state": "Open",
+   "due": "2027-03-30",
+   "state": "Waiting for requester",
    "department": "City Clerk's Office",
    "text": "Subject — Public Records Request Regarding the December 15, 2026, Duvall City Council Decisions on Housing Density and Building Heights Pursuant to the Washington State Public Records Act (RCW 42.56), I request copies of all existing public records documenting communications, information, public input and data made available to the Duvall City Council, collectively or individually, pertaining to the proposals to allow taller buildings and higher-density development in certain areas of Duvall, regardless of whether individual councilmembers ultimately relied upon such information in casting their votes on December 15, 2026. This request encompasses the following agenda bills, including their ",
    "url": "https://duvallwa.nextrequest.com/requests/26-452",
@@ -34,11 +34,23 @@
   {
    "id": "26-444",
    "date": "2026-12-10",
-   "due": "2027-01-09",
+   "due": "2027-02-26",
    "state": "Open",
    "department": "City Clerk's Office",
    "text": "Under the Washington Public Records Act, RCW 42.56, I request AI chatbot conversations concerning government functions in the City of Duvall, from October 7, 2025 through October 17, 2026, on accounts used by the following people: - Larissa Grundell; - City Administrator Cynthia McNabb; and - any employee who drafted or made substantial written contributions to any of these laws: 1. Ordinance No. 1355 (new rules for city public property and parks: no camping or overnight vehicle use, storage of property, park hours), adopted August 18, 2026 2. Ordinance No. 1350 (rewrite of Title 9 water, sewer, stormwater and utility billing, including shutoff notices), adopted April 7, 2026 3. Ordinance No",
    "url": "https://duvallwa.nextrequest.com/requests/26-444",
+   "projects": [],
+   "documents": [],
+   "docs_ok": true
+  },
+  {
+   "id": "26-434",
+   "date": "2026-12-07",
+   "due": "2027-01-06",
+   "state": "Closed",
+   "department": "City Clerk's Office",
+   "text": "Hi, I'm following up on a request that I made on October 20, 2026. I requested all comment letters received related to the SEPA comment period on Title 14 and Comp Plan Amendments, SEPA File No. 202603486. When can I expect a response? Thanks so much for your help. Betsy MacWhinney",
+   "url": "https://duvallwa.nextrequest.com/requests/26-434",
    "projects": [],
    "documents": [],
    "docs_ok": true
@@ -377,8 +389,8 @@
   {
    "id": "26-370",
    "date": "2026-10-30",
-   "due": "2026-11-29",
-   "state": "Overdue",
+   "due": "2026-12-30",
+   "state": "Open",
    "department": "City Clerk's Office",
    "text": "All comment letters received related to the SEPA comment period on Title 14 and Comp Plan Amendments, SEPA File No. 202603486.",
    "url": "https://duvallwa.nextrequest.com/requests/26-370",
