@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "upcoming": [
   {
    "id": "https://www.duvallwa.gov/Calendar.aspx?EID=10693",
@@ -21,6 +21,28 @@
    "end": "2027-01-04T19:30:00",
    "location": "15619 Main Street, NE Duvall, WA 98019",
    "url": "https://www.duvallwa.gov/Calendar.aspx?EID=10793",
+   "agenda": null
+  },
+  {
+   "id": "https://www.duvallwa.gov/Calendar.aspx?EID=6648",
+   "title": "Committee of the Whole Workshop",
+   "canceled": false,
+   "date": "2027-01-05",
+   "start": "2027-01-05T17:30:00",
+   "end": "2027-01-05T19:00:00",
+   "location": "15619 Main Street, NEDuvall, WA 98019",
+   "url": "https://www.duvallwa.gov/Calendar.aspx?EID=6648",
+   "agenda": null
+  },
+  {
+   "id": "https://www.duvallwa.gov/Calendar.aspx?EID=6752",
+   "title": "Duvall City Council Meeting",
+   "canceled": false,
+   "date": "2027-01-05",
+   "start": "2027-01-05T19:00:00",
+   "end": "2027-01-05T21:30:00",
+   "location": "15619 Main Street, NEDuvall, WA 98019",
+   "url": "https://www.duvallwa.gov/Calendar.aspx?EID=6752",
    "agenda": null
   }
  ],
