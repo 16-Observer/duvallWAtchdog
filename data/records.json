@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "requests": [
   {
    "id": "26-452",
@@ -59,7 +59,7 @@
    "id": "26-431",
    "date": "2026-12-03",
    "due": "2027-01-03",
-   "state": "Open",
+   "state": "Due soon",
    "department": "City Clerk's Office",
    "text": "Under the Washington Public Records Act, I request the following City records concerning fire and emergency medical service capacity for the proposed Title 14 and Comprehensive Plan amendments discussed at the December 1, 2026 City Council meeting. District 45 Chair Mike Beard’s email. Please provide the original email to the mayor and City Council concerning District 45’s ability to respond to the proposed zoning and density changes. The email refers to Beard’s August 18, 2026 public comments and quotes page six of the October 1, 2026 SEPA checklist. Commissioner John O’Gara referred to the correspondence at approximately 4:30:26 in the December 1 meeting recording. Please include the origi",
    "url": "https://duvallwa.nextrequest.com/requests/26-431",
@@ -71,7 +71,7 @@
    "id": "26-430",
    "date": "2026-12-03",
    "due": "2027-01-02",
-   "state": "Open",
+   "state": "Due soon",
    "department": "City Clerk's Office",
    "text": "Under the Public Records Act, chapter 42.56 RCW, I am requesting the records listed below. The draft 2024 Comprehensive Plan amendments rely on the housing pipeline to calculate Duvall's remaining housing need. The Housing Element counts 208 pipeline units: 12 at the 65 Degrees condo building, 24 at the Main Street Development, 1 ADU, 146 market-rate units, and 25 at Acres of Diamonds. The most recent Current Development Map I could find on the City's website is dated March 2024. Residents cannot check these figures or see how much approved housing is still waiting to be built, without current records. Unless noted, the request covers January 1, 2020, to the date of this letter. Records requ",
    "url": "https://duvallwa.nextrequest.com/requests/26-430",
@@ -390,7 +390,7 @@
    "id": "26-370",
    "date": "2026-10-30",
    "due": "2026-12-30",
-   "state": "Due soon",
+   "state": "Closed",
    "department": "City Clerk's Office",
    "text": "All comment letters received related to the SEPA comment period on Title 14 and Comp Plan Amendments, SEPA File No. 202603486.",
    "url": "https://duvallwa.nextrequest.com/requests/26-370",
@@ -400,6 +400,126 @@
      "title": "Re_ Records Request 26-370 - Response to Inquiry.pdf",
      "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-370/7a82e5dc-b81c-4a40-a2a9-3d8d39c7e67c.pdf",
      "uploaded": "12/16/2026"
+    },
+    {
+     "title": "2026.10.02 Meg Cochrane_Attachment 1.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-370/6e2a50e2-2374-4f41-8c05-798b30769f2a.pdf",
+     "uploaded": "12/22/2026"
+    },
+    {
+     "title": "2026.10.02 Morgan Bridges.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-370/5fdc9537-97a1-4c70-9842-552d37592ae9.pdf",
+     "uploaded": "12/22/2026"
+    },
+    {
+     "title": "2026.10.10 Marlene Lambert.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-370/92088ae0-ec70-424b-a6c7-b5de23869073.pdf",
+     "uploaded": "12/22/2026"
+    },
+    {
+     "title": "2026.10.08 Simone Oliver.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-370/52ff7a68-f882-43c0-81c5-d26c15495718.pdf",
+     "uploaded": "12/22/2026"
+    },
+    {
+     "title": "2026.10.10 Marlene Lambert_Attachment 1.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-370/14022275-7d6b-400e-b53d-29a7a70831f5.pdf",
+     "uploaded": "12/22/2026"
+    },
+    {
+     "title": "2026.10.10 Terry Mandeville_Email 1.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-370/cfeb4ad7-1d50-42f3-816d-a8a6367c6ada.pdf",
+     "uploaded": "12/22/2026"
+    },
+    {
+     "title": "2026.10.10 Terry Mandeville_Email 2.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-370/37b3e880-83f7-42cf-a3cb-351245c51f41.pdf",
+     "uploaded": "12/22/2026"
+    },
+    {
+     "title": "2026.10.12 Brianne Randall.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-370/e9f0fb7f-683a-4988-a7ee-a340f8c120a1.pdf",
+     "uploaded": "12/22/2026"
+    },
+    {
+     "title": "2026.10.13 Bree Randall-Gay.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-370/dea43cf0-e297-4f2d-8ea3-77ba1b75a704.pdf",
+     "uploaded": "12/22/2026"
+    },
+    {
+     "title": "2026.10.14 Anastasia Maier_Email 1.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-370/d5c08947-e72b-48b1-8ea3-3cfe145f2e09.pdf",
+     "uploaded": "12/22/2026"
+    },
+    {
+     "title": "2026.10.14 Anastasia Maier_Email 1_Attachment 1.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-370/179e3b66-c6f2-41a1-85e9-6e1726efe31a.pdf",
+     "uploaded": "12/22/2026"
+    },
+    {
+     "title": "2026.10.14 Anastasia Maier_email 2.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-370/55ee4607-3686-4b5d-ae92-55c9f0c47a99.pdf",
+     "uploaded": "12/22/2026"
+    },
+    {
+     "title": "2026.10.14 Richard Aramburu Law Offices.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-370/0c63c8a3-325a-42f3-bdb1-fc2fdf39631e.pdf",
+     "uploaded": "12/22/2026"
+    },
+    {
+     "title": "2026.10.14 Anastasia Maier_Email 2_Attachment 1.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-370/d1ffe763-2ca3-405e-83ce-274a9ba9398d.pdf",
+     "uploaded": "12/22/2026"
+    },
+    {
+     "title": "2026.10.14 Richard Aramburu Law Offices_Attachment 1.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-370/fb9e7ef9-4f7c-4a71-8b14-00673218b823.pdf",
+     "uploaded": "12/22/2026"
+    },
+    {
+     "title": "2026.10.15 Andrew Gonzalez.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-370/6536251f-aa0d-4572-a461-84f9c9c861d9.pdf",
+     "uploaded": "12/22/2026"
+    },
+    {
+     "title": "2026.10.15 Aurora Irene Morgan.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-370/ff765fce-825e-462b-8d08-d93732d0228f.pdf",
+     "uploaded": "12/22/2026"
+    },
+    {
+     "title": "2026.10.15 Elizabeth Hill.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-370/aa764103-0580-4d54-bd19-2182c248578d.pdf",
+     "uploaded": "12/22/2026"
+    },
+    {
+     "title": "2026.10.15 Casey Hinch.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-370/492cab82-738a-4aa0-9a2d-c9a31420c629.pdf",
+     "uploaded": "12/22/2026"
+    },
+    {
+     "title": "2026.10.15 Eva Mady.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-370/6b4e3b43-c59e-4eec-9712-7410976c4b27.pdf",
+     "uploaded": "12/22/2026"
+    },
+    {
+     "title": "2026.10.15 Grace Woods.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-370/d89fb53f-51fe-4f35-8294-4da3af481c2f.pdf",
+     "uploaded": "12/22/2026"
+    },
+    {
+     "title": "2026.10.15 J. B., Anne and Hanah Rawlings.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-370/21697c94-7515-4c7f-9ae1-a1eb2b8557c9.pdf",
+     "uploaded": "12/22/2026"
+    },
+    {
+     "title": "2026.10.15 Jennifer Knaplund_Email 1.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-370/b2038e3c-9996-42c2-aca3-b67046446f0c.pdf",
+     "uploaded": "12/22/2026"
+    },
+    {
+     "title": "2026.10.15 Jennifer Knaplund_Email 2.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-370/09169b43-2bde-4bba-844b-9bd9e7d7b487.pdf",
+     "uploaded": "12/22/2026"
     }
    ],
    "docs_ok": true
