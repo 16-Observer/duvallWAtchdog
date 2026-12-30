@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "upcoming": [
   {
    "id": "https://www.duvallwa.gov/Calendar.aspx?EID=11270",
@@ -54,6 +54,17 @@
    "end": "2027-01-11T19:00:00",
    "location": "Duvall Visitor Center<br>15619 Main Street, NEDuvall, WA 98019",
    "url": "https://www.duvallwa.gov/Calendar.aspx?EID=11170",
+   "agenda": null
+  },
+  {
+   "id": "https://www.duvallwa.gov/Calendar.aspx?EID=10595",
+   "title": "Planning Commission Meeting",
+   "canceled": false,
+   "date": "2027-01-13",
+   "start": "2027-01-13T18:00:00",
+   "end": "2027-01-13T20:00:00",
+   "location": "Duvall Visitor Center<br>15619 Main Street, NEDuvall, WA 98019",
+   "url": "https://www.duvallwa.gov/Calendar.aspx?EID=10595",
    "agenda": null
   }
  ],
