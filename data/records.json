@@ -5,12 +5,28 @@
    "id": "26-465",
    "date": "2026-12-26",
    "due": "2027-01-26",
-   "state": "Open",
+   "state": "Closed",
    "department": "City Clerk's Office",
    "text": "Public Records Request — City of Duvall Requester: Blake Browning, owner of the property below. I am requesting the complete permit file for the following records for [address], Duvall, WA 98019 (Parcel/APN 3820350130): 1. Permit HB-4043 — Historic Building Permit, created June 25, 2000 (believed to be the original new single-family residence permit). I am requesting the full file, including the permit application, the name of the applicant, contractor, and/or builder, all inspection records, the certificate of occupancy, and any plans, drawings, or site plans if any were retained. 2. Permit HB-2177 — Historic Building Permit, created December 29, 1998 (full file). 3. Permit HS-331 — Histori",
    "url": "https://duvallwa.nextrequest.com/requests/26-465",
    "projects": [],
-   "documents": [],
+   "documents": [
+    {
+     "title": "14811 1st Ave NE - Sewer Application.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-465/9b97e15c-2a5b-45be-a6e4-ef9a594fcb8a.pdf",
+     "uploaded": "12/30/2026"
+    },
+    {
+     "title": "14811 1st AVE NE - Water Service Application.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-465/2d2bf530-f6e6-4523-b722-2254fdeda34e.pdf",
+     "uploaded": "12/30/2026"
+    },
+    {
+     "title": "Permit Number 3267.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-465/dd3b991a-7a15-4eba-92c7-a247da31047f.pdf",
+     "uploaded": "12/30/2026"
+    }
+   ],
    "docs_ok": true
   },
   {
