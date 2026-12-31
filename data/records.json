@@ -382,12 +382,38 @@
    "id": "26-390",
    "date": "2026-11-10",
    "due": "2026-12-10",
-   "state": "Waiting for requester",
+   "state": "Closed",
    "department": "City Clerk's Office",
    "text": "I am looking for all right-of-way permits and any other permits Comcast obtained for utility work within The Ridge on Big Rock, along with the associated site plans, construction drawings, or other documents showing exactly where the digging, trenching, or boring took place. I believe the work was done in 2026, but the permits may have been issued as early as 2025. I want to make sure we capture all permits and plans related to Comcast’s work in the neighborhood during that timeframe.",
    "url": "https://duvallwa.nextrequest.com/requests/26-390",
    "projects": [],
-   "documents": [],
+   "documents": [
+    {
+     "title": "ROW-25-44_20250708_Approved Plans.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-390/6669d86d-937c-4945-afcd-d1139be34873.pdf",
+     "uploaded": "12/09/2026"
+    },
+    {
+     "title": "PRR 26-390 from Teri Wallace.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-390/7c8f7dc5-e7af-4daa-8c23-c6c87ba1d434.pdf",
+     "uploaded": "12/09/2026"
+    },
+    {
+     "title": "20250818_ROW-25-48_Approved Plans.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-390/2012bc51-2741-4f51-9329-b34021c68932.pdf",
+     "uploaded": "12/09/2026"
+    },
+    {
+     "title": "20251202_ROW-25-45 Approved.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-390/851f96cf-8e83-451d-82e7-3dbdc7e2a8d2.pdf",
+     "uploaded": "12/09/2026"
+    },
+    {
+     "title": "ROW-25-76_20250527_Approved Plans.pdf",
+     "url": "https://nextrequestdev.s3.amazonaws.com/duvallwa/26-390/7415ff0b-65f9-446a-860c-dc53e6076988.pdf",
+     "uploaded": "12/09/2026"
+    }
+   ],
    "docs_ok": true
   },
   {
