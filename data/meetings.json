@@ -1,17 +1,6 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "upcoming": [
-  {
-   "id": "https://www.duvallwa.gov/Calendar.aspx?EID=11270",
-   "title": "City Hall & Permitting Center - EARLY CLOSING",
-   "canceled": false,
-   "date": "2026-12-31",
-   "start": "2026-12-31T12:00:00",
-   "end": "2026-12-31T16:00:00",
-   "location": "Duvall, WA 98019",
-   "url": "https://www.duvallwa.gov/Calendar.aspx?EID=11270",
-   "agenda": null
-  },
   {
    "id": "https://www.duvallwa.gov/Calendar.aspx?EID=10793",
    "title": "Parks Advisory Commission Meeting",
